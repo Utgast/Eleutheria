@@ -1,0 +1,101 @@
+{
+  "mcpServers": {
+    "geometry-server": {
+      "command": "python",
+      "args": [
+        "mcp_geometry_server.py"
+      ],
+      "cwd": "./",
+      "env": {},
+      "description": "Geometry and Vector Operations Server with Screen Monitoring",
+      "capabilities": {
+        "resources": true,
+        "tools": true,
+        "prompts": true,
+        "monitoring": true,
+        "professional_analysis": true
+      }
+    }
+  },
+  "server": {
+    "name": "geometry-server",
+    "version": "1.0.0",
+    "description": "MCP Server für Geometrie- und Vektoroperationen",
+    "author": "Geometry Visualization Project",
+    "license": "MIT"
+  },
+  "resources": [
+    {
+      "uri": "geometry://vectors/2d",
+      "name": "2D Vectors Collection",
+      "description": "Sammlung aller 2D Vektoren mit Berechnungen"
+    },
+    {
+      "uri": "geometry://vectors/3d",
+      "name": "3D Vectors Collection",
+      "description": "Sammlung aller 3D Vektoren mit Berechnungen"
+    },
+    {
+      "uri": "geometry://visualizations/current",
+      "name": "Current Visualizations",
+      "description": "Aktuelle Visualisierungen und Plot-Daten"
+    },
+    {
+      "uri": "screen://monitor/active",
+      "name": "Active Screen Monitor",
+      "description": "Überwacht aktive Fenster und Bildschirminhalte"
+    },
+    {
+      "uri": "analysis://professional/context",
+      "name": "Professional Context Analysis",
+      "description": "Professionelle Analyse des aktuellen Arbeitskontext"
+    }
+  ],
+  "tools": [
+    {
+      "name": "add_2d_vector",
+      "description": "Füge einen neuen 2D Vektor hinzu",
+      "category": "creation"
+    },
+    {
+      "name": "add_3d_vector",
+      "description": "Füge einen neuen 3D Vektor hinzu",
+      "category": "creation"
+    },
+    {
+      "name": "vector_operations",
+      "description": "Führe mathematische Operationen zwischen Vektoren durch",
+      "category": "computation"
+    },
+    {
+      "name": "create_visualization",
+      "description": "Erstelle Visualisierungen der Vektoren",
+      "category": "visualization"
+    },
+    {
+      "name": "geometric_analysis",
+      "description": "Analysiere geometrische Eigenschaften",
+      "category": "analysis"
+    },
+    {
+      "name": "monitor_screen",
+      "description": "Überwache Bildschirmaktivitäten und aktive Fenster",
+      "category": "monitoring"
+    },
+    {
+      "name": "capture_context",
+      "description": "Erfasse aktuellen Arbeitskontext professionell",
+      "category": "monitoring"
+    },
+    {
+      "name": "analyze_ui_state",
+      "description": "Analysiere UI-Status und gebe professionelle Empfehlungen",
+      "category": "analysis"
+    },
+    {
+      "name": "provide_expert_guidance",
+      "description": "Gebe Expertenrat basierend auf aktuellem Kontext",
+      "category": "guidance"
+    }
+  ]
+}
