@@ -66,14 +66,18 @@ site/
 .ipynb_checkpoints
 *.ipynb
 
-# Data files (exclude large data)
+# Data files (exclude large data, but keep HE4 profiles in data/)
 *.csv
-*.xlsx
 *.json
 *.txt
+*.ipynb
 !requirements.txt
 !README*.txt
+!README*.md
 !LICENSE*.txt
+!data/he4_profiles/*.xlsx
+!data/**/*.xlsx
+!data/**/README.md
 
 # Logs
 *.log

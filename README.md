@@ -8,6 +8,8 @@
 
 Eine umfassende Python-Bibliothek für geometrische Berechnungen, Vektoroperationen und 3D-Visualisierungen mit MCP (Model Context Protocol) Integration.
 
+> **📖 Neu hier?** Siehe [GETTING_STARTED.md](GETTING_STARTED.md) für eine ausführliche Einführung!
+
 ## 🚀 Features
 
 - **Geometrische Operationen**: Umfassende 2D/3D Vektorberechnungen
@@ -85,7 +87,9 @@ python mcp_geometry_client.py
 from eleutheria import profile_analyzer
 
 # HE4 Excel-Datei analysieren
-analyzer = profile_analyzer.HE4ProfileAnalyzer("HE4-S3-82-PL-024-045_horizontal.xlsx")
+analyzer = profile_analyzer.HE4ProfileAnalyzer(
+    "data/he4_profiles/HE4-S3-82-PL-024-045_horizontal.xlsx"
+)
 profiles = analyzer.extract_profiles()
 analyzer.visualize()
 ```
@@ -183,18 +187,22 @@ Eleutheria/
 │   ├── workflows/
 │   │   └── ci.yml              # CI/CD Pipeline
 │   └── dependabot.yml          # Dependency Updates
-├── eleutheria/                 # Haupt-Package
+├── eleutheria/                 # Haupt-Package (Bibliothek)
 │   └── __init__.py
 ├── tests/                      # Test Suite
 │   ├── __init__.py
 │   ├── conftest.py            # Pytest Fixtures
 │   └── test_vectors.py        # Vector Tests
+├── data/                       # Datendateien
+│   ├── he4_profiles/          # HE4 Profil-Daten (Excel)
+│   └── README.md              # Daten-Dokumentation
 ├── docs/                       # Dokumentation
 ├── .pre-commit-config.yaml    # Pre-commit Hooks
 ├── pyproject.toml             # Project Config
 ├── Makefile                   # Automation Tasks
 ├── requirements.txt           # Dependencies
-└── README.md
+├── README.md                  # Hauptdokumentation (diese Datei)
+└── GETTING_STARTED.md         # Schnellstart-Anleitung
 ```
 
 ## 🔐 Sicherheit
